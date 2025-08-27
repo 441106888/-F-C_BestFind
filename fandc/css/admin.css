@@ -1,0 +1,11 @@
+.adminsidebar {
+    background-color: #034811 !important;
+    opacity: 1;
+  }
+  .admintopbar {
+    background-color: #5fc673 !important;
+  }
+  .chart-container {
+    max-width: 600px;
+    margin: auto;
+}
